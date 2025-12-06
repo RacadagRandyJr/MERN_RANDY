@@ -1,0 +1,196 @@
+/* =================== Global Page =================== */
+.reports-page {
+  padding: 30px 45px;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  background: linear-gradient(145deg, #eef2f7, #f8fafc);
+  color: #2d2d2d;
+}
+
+/* =================== Titles =================== */
+h1 {
+  text-align: center;
+  margin-bottom: 35px;
+  font-weight: 800;
+  color: #1f2d3d;
+  letter-spacing: 1px;
+}
+
+/* =================== Summary Cards =================== */
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.summary-box {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.summary-box:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 15px 32px rgba(0,0,0,0.12);
+}
+
+.summary-box h3 {
+  font-size: 0.95rem;
+  color: #6c7a89;
+  margin-bottom: 6px;
+  font-weight: 500;
+}
+
+.summary-box h2 {
+  margin: 8px 0;
+  font-size: 1.7rem;
+  color: #2a43d1;
+  font-weight: 700;
+}
+
+.summary-sub {
+  font-size: 0.85rem;
+  color: #7f8c8d;
+}
+
+/* =================== Report Section (Tables, Filters) =================== */
+.report-section {
+  margin-bottom: 40px;
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(12px);
+  padding: 22px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+.report-section h2 {
+  margin-bottom: 18px;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #1f2d3d;
+}
+
+/* =================== Filter Bar =================== */
+.filter-bar {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.filter-bar input,
+.filter-bar select {
+  padding: 10px 14px;
+  border-radius: 10px;
+  border: 1px solid #d1d5db;
+  background: #ffffff;
+  outline: none;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.filter-bar input:focus,
+.filter-bar select:focus {
+  border-color: #0d61de65;
+  box-shadow: 0 0 5px rgba(11, 10, 108, 0.3);
+}
+
+/* =================== Tables =================== */
+.table-wrapper {
+  overflow-x: auto;
+  border-radius: 12px;
+}
+
+.report-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 650px;
+  font-size: 0.95rem;
+}
+
+.report-table thead {
+  background: #011a53;
+  color: #fff;
+}
+
+.report-table th,
+.report-table td {
+  padding: 12px 14px;
+  text-align: left;
+}
+
+.report-table tbody tr {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.report-table tbody tr:hover {
+  background: #f4f9f7;
+  transition: background 0.2s ease;
+}
+
+/* Stock status colors */
+.in-stock {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.out-of-stock {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+/* Scrollable table box */
+.table-wrapper.scrollable {
+  max-height: 300px;
+  overflow-y: auto;
+  border-radius: 14px;
+  border: 1px solid #ddd;
+  margin-top: 12px;
+  padding: 6px;
+}
+
+/* More items indicator */
+.more-items {
+  text-align: center;
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: 8px;
+}
+
+/* =================== Charts =================== */
+.chart-section {
+  margin-top: 40px;
+}
+
+.charts-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+}
+
+.chart-wrapper {
+  flex: 1 1 45%;
+  min-height: 300px;
+  background: rgba(255, 255, 255, 0.75);
+  padding: 18px;
+  border-radius: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255,255,255,0.5);
+}
+
+/* =================== Responsive =================== */
+@media (max-width: 768px) {
+  .charts-container {
+    flex-direction: column;
+  }
+
+  .chart-wrapper {
+    flex: 1 1 100%;
+  }
+}
